@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chillcomply.com/sitemap.xml

@@ -1,0 +1,1 @@
+{"name": "ChillComply", "short_name": "ChillComply", "start_url": "/", "display": "browser", "background_color": "#07162b", "theme_color": "#07162b", "icons": [{"src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml"}, {"src": "/logo-512.png", "sizes": "512x512", "type": "image/png"}]}
